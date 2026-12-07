@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:52:32+00:00",
+ "updated": "2026-12-07T02:03:31+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -202,14 +202,14 @@
    "location": "Hyderabad, India",
    "submission_opens": null,
    "abstract_deadline": null,
-   "full_paper_deadline": "2026-07-15",
+   "full_paper_deadline": null,
    "notification": null,
    "camera_ready": null,
    "submission_type": null,
    "publication": null,
-   "notes": "Paper submission deadline extended to 15 July 2026 (hard deadline).",
-   "page_hash": "0849e7f640a7",
-   "checked": "2026-12-01"
+   "notes": "Theme: Digital Earth - Modeling, Mapping, and Monitoring; venue at The Park, Hyderabad.",
+   "page_hash": "9379a200e2b9",
+   "checked": "2026-12-07"
   },
   {
    "name": "IEEE Aerospace Conference",

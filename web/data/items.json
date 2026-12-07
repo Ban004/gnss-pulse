@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-06T17:27:37+00:00",
+ "updated": "2026-12-07T02:03:28+00:00",
  "failed_sources": [
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Machine-Learning Detection of Slow Slip Event Windows in Hikurangi GNSS Time Series",
+   "url": "https://doi.org/10.24135/fhe1vw31",
+   "summary": "Slow slip events (SSEs) are gradual fault movements that release tectonic stress over days to months without producing strong shaking. They can reveal important changes in earthquake-prone plate boundaries (Bürgmann, 2018; Wallace, 2020). Along New Zealand’s Hikurangi margin, SSE signals are often only millimetres in size and are difficult to separate from noise in Global Navigation Satellite System (GNSS) records, which track how the ground moves over time. This research develops a reproducible machine-learning pipeline to screen GNSS data for short periods that may contain signs of SSEs. Daily East, North, and Vertical displacement data from five Hikurangi GNSS stations between November 2010 and December 2024 were pre-processed to remove long-term trends, seasonal effects, outliers, offsets, and common-mode noise. Because confirmed examples are scarce, simulated slow-slip signals were injected within real background noise to give the machine learning models more examples from which to learn. Three detection approaches were evaluated, ranging from a simple model to an advanced artificial-intelligence model capable of learning patterns across stations and over time. The best-performing model was the convolutional neural network. It correctly classified 85% of the test periods, produced no false alarms, and detected 56% of known SSEs. These results indicate that the model is highly reliable when it identifies a potential event, although it still misses some known cases. This s",
+   "source": "Crossref",
+   "date": "2026-12-07",
+   "kind_hint": "paper",
+   "doi": "10.24135/fhe1vw31",
+   "venue": "Rangahau Aranga: AUT Graduate Review",
+   "authors": "Huong Hoang",
+   "issn": [
+    "2815-8202"
+   ],
+   "id": "7967e7f6c61db685",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Develops a machine-learning pipeline to detect subtle slow slip event signals in GNSS time series from New Zealand.",
+   "importance": 3,
+   "deadline": null,
+   "location": "Auckland, New Zealand",
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-07T02:03:28+00:00",
+   "media": 1
+  },
+  {
+   "title": "The Multi-band and Multi-channel RFIC Receiver for Anti-Jamming GNSS System",
+   "url": "https://doi.org/10.5762/kais.2026.27.11.38",
+   "summary": "",
+   "source": "Crossref",
+   "date": "2026-11-30",
+   "kind_hint": "paper",
+   "doi": "10.5762/kais.2026.27.11.38",
+   "venue": "Journal of the Korea Academia-Industrial cooperation Society",
+   "authors": "JaeHong Eom, Jeongwoo Han, Jeong-Won Kim",
+   "issn": [
+    "1975-4701",
+    "2288-4688"
+   ],
+   "id": "c67b0c5043a355ad",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Presents a multi-band and multi-channel RFIC receiver architecture engineered for anti-jamming GNSS systems.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-07T02:03:28+00:00",
+   "media": 1
+  },
+  {
+   "title": "No direction home: How can GPS jamming be stopped? - The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/06/prevent-gps-jamming-spoofing/",
+   "summary": "No direction home: How can GPS jamming be stopped? &nbsp;&nbsp; The National",
+   "source": "Google News LEO-PNT / jamming / spoofing",
+   "date": "2026-12-04",
+   "kind_hint": "news",
+   "doi": null,
+   "venue": "Google News LEO-PNT / jamming / spoofing",
+   "id": "0c18fadda2a1b7a0",
+   "relevant": true,
+   "category": "news",
+   "ai_summary": "Discusses the growing operational impact of GPS jamming and explores technical and operational countermeasures.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-07T02:03:28+00:00",
+   "media": 1
+  },
   {
    "title": "Code, rules and logs for: Ionospheric earthquake-warning rules fire as often at random times",
    "url": "https://doi.org/10.5281/zenodo.24881156",
@@ -703,8 +775,7 @@
    "region": "Other",
    "tier": "unknown",
    "added": "2026-12-05T17:31:46+00:00",
-   "media": 1,
-   "image": "https://www.thenationalnews.com/resizer/v2/L2KQC6DURM36PXEZORBOCVQK3A.jpg?auth=25a785b0ba099e4d4ea4c939ed7e673028174bd81b971773b39765dd9a98c626&smart=true&width=1200&height=630"
+   "media": 1
   },
   {
    "title": "TrustPoint Builds C-Band Navigation Satellite Constellation to Resist GPS Jamming and Spoofing - Avi-Go",
@@ -1375,8 +1446,7 @@
    "region": "Other",
    "tier": "unknown",
    "added": "2026-12-04T22:14:54+00:00",
-   "media": 1,
-   "image": "https://www.thenationalnews.com/resizer/v2/L2KQC6DURM36PXEZORBOCVQK3A.jpg?auth=25a785b0ba099e4d4ea4c939ed7e673028174bd81b971773b39765dd9a98c626&smart=true&width=1200&height=630"
+   "media": 1
   },
   {
    "title": "Ukrainian developer creates AlterWay mobile navigator that works during GPS jamming and spoofing - dev.ua",
