@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:40:45+00:00",
+ "updated": "2026-12-09T15:31:33+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -244,14 +244,14 @@
    "location": "Buffalo, USA",
    "submission_opens": null,
    "abstract_deadline": null,
-   "full_paper_deadline": null,
+   "full_paper_deadline": "2027-02-14",
    "notification": null,
    "camera_ready": null,
-   "submission_type": null,
+   "submission_type": "full paper",
    "publication": "IEEE Xplore Digital Library",
-   "notes": "Accepted papers published in IEEE Xplore and indexed in Scopus and Web of Science.",
-   "page_hash": "f583f36cb406",
-   "checked": "2026-11-06"
+   "notes": "Accepted papers will be published in IEEE Xplore and indexed in Scopus and Web of Science.",
+   "page_hash": "e868d9414779",
+   "checked": "2026-12-09"
   },
   {
    "name": "IEEE Intl. Conference on Acoustics",
