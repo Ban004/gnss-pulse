@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:02:14+00:00",
+ "updated": "2026-12-15T05:36:13+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -154,7 +154,7 @@
    "url": "https://events.tuni.fi/icl-gnss/",
    "rank": "Major",
    "area": "GNSS",
-   "edition": "ICL‑GNSS 2027",
+   "edition": "ICL-GNSS 2027",
    "start": "2027-10-05",
    "end": "2027-10-07",
    "location": "Barcelona, Spain",
@@ -164,10 +164,10 @@
    "notification": null,
    "camera_ready": null,
    "submission_type": null,
-   "publication": null,
-   "notes": "Details pending; current site still reflects the 2026 edition.",
-   "page_hash": "375729d6de0b",
-   "checked": "2026-11-18"
+   "publication": "IEEE Xplore",
+   "notes": "Co‑sponsored by IEEE; 2026 proceedings are already available online",
+   "page_hash": "0c0e961883a9",
+   "checked": "2026-12-15"
   },
   {
    "name": "IEEE Intl. Geoscience and Remote Sensing Symposium",
@@ -312,9 +312,9 @@
    "camera_ready": null,
    "submission_type": "abstract",
    "publication": null,
-   "notes": "Financial support applications close 2026-12-01; hybrid (in‑person at Austria Center Vienna and online) format.",
-   "page_hash": "4c7ccc775bd2",
-   "checked": "2026-12-01"
+   "notes": "Held in Vienna (Austria) and online; abstract deadline 2027-01-12",
+   "page_hash": "ed5e4ac817df",
+   "checked": "2026-12-15"
   },
   {
    "name": "AGU Annual Meeting",
