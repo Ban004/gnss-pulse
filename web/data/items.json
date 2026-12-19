@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-19T14:35:44+00:00",
+ "updated": "2026-12-19T18:46:07+00:00",
  "failed_sources": [
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Estimator-side robustness analysis of equivalent-receiver-aided MPR–SDR–GN under an HF skywave TDOA interface",
+   "url": "https://doi.org/10.1038/s41598-026-79033-9",
+   "summary": "High-frequency (HF) skywave propagation enables over-the-horizon source localization but complicates the interpretation of receiver timing measurements. Time-difference-of-arrival (TDOA) methods infer position from relative delays, which are distorted by ionospheric refraction and propagation mismatch. Long source ranges further amplify estimation instability and large positioning errors. This paper proposes an equivalent-receiver-aided modified polar representation (MPR)–semidefinite relaxation (SDR)–Gauss–Newton (GN) framework for robust HF skywave TDOA localization. Three main contributions are made. First, an equivalent-receiver geometry is constructed using virtual reflection heights and geodetic coordinates while accounting for propagation and geometry mismatch, thereby representing HF skywave propagation through a range-difference observation model suitable for TDOA localization. Second, a weighted nonlinear least-squares localization model is formulated in MPR by separating source direction from inverse range and accounting for measurement-error correlations induced by common-reference differencing. Third, a joint MPR–SDR–GN localization algorithm is developed by integrating multidimensional scaling (MDS) initialization, constrained SDR estimation, and weighted GN refinement to reduce initialization sensitivity and suppress large localization errors under challenging receiver geometries. Simulations show that the proposed algorithm achieves lower large-error probabili",
+   "source": "OpenAlex",
+   "date": "2026-12-17",
+   "kind_hint": "paper",
+   "doi": "10.1038/s41598-026-79033-9",
+   "venue": "Scientific Reports",
+   "issn": [
+    "2045-2322"
+   ],
+   "id": "3af2d2ea30e8cf2f",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Proposes an equivalent-receiver-aided MPR-SDR-GN framework for HF skywave TDOA localization.\nMitigates ionospheric refraction errors and enhances positioning robustness over long ranges.",
+   "importance": 2,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "Q1",
+   "added": "2026-12-19T18:46:07+00:00",
+   "media": 1
+  },
   {
    "title": "Современные методы навигации автономного карьерного транспорта в условиях деградации сигналов глобальных навигационных спутниковых систем",
    "url": "https://doi.org/10.12731/3033-5965-2026-16-4-466",
