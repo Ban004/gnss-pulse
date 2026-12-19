@@ -1,10 +1,33 @@
 {
- "updated": "2026-12-19T18:46:07+00:00",
+ "updated": "2026-12-19T23:18:36+00:00",
  "failed_sources": [
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Closed-form six-DOF pose estimation for curved box-girder launching using re-locatable BeiDou antenna arrays",
+   "url": "https://doi.org/10.1117/12.3140655",
+   "summary": "Incremental launching of curved box girders requires continuous six‑degree‑of‑freedom pose information, yet total stations are frequently blocked on congested sites and single BeiDou receivers provide only position. This paper presents a closed‑form algorithm that estimates the full pose of a girder segment using a small set of relocatable BeiDou antennas. Translation and rotation are decoupled by centroid subtraction, and the optimal rotation is obtained through singular value decomposition of the cross‑covariance matrix. Both Z–Y–X and X–Y–Z Euler conventions are given; the latter matches the physical roll‑pitch‑yaw sequence of a bridge deck. Multi‑epoch averaging during stationary pauses further suppresses measurement noise. Validation against data from an actual launching project—a girder of 700 m plan radius moving along a 100 m radius, 1 % slope trajectory—shows millimeter‑level translation accuracy and angular accuracy near 0.01°. Residual norms of the four‑antenna Procrustes fit serve as a real‑time fault indicator. The algorithm does not change when antennas are relocated; only the local coordinates need updating. Each solution requires microseconds, satisfying real‑time demands.",
+   "source": "Crossref",
+   "date": "2026-12-19",
+   "kind_hint": "conference",
+   "doi": "10.1117/12.3140655",
+   "venue": "Ninth International Conference on Environmental Science and Civil Engineering (ICESCE 2026)",
+   "authors": "Xiaoping Zhang, Min Wang",
+   "issn": [],
+   "id": "203f3bd81e0934ef",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Develops a closed-form algorithm for full 6-DOF pose estimation in curved box-girder launching using relocatable BeiDou antenna arrays.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-19T23:18:36+00:00",
+   "media": 1
+  },
   {
    "title": "Estimator-side robustness analysis of equivalent-receiver-aided MPR–SDR–GN under an HF skywave TDOA interface",
    "url": "https://doi.org/10.1038/s41598-026-79033-9",
