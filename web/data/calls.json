@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:26:22+00:00",
+ "updated": "2026-12-23T00:48:39+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -123,9 +123,9 @@
    "camera_ready": null,
    "submission_type": "both",
    "publication": null,
-   "notes": "Registration opens December 2026",
-   "page_hash": "552df3bd2189",
-   "checked": "2026-11-01"
+   "notes": "Registration opens 2026-12-22",
+   "page_hash": "352b63e1236c",
+   "checked": "2026-12-23"
   },
   {
    "name": "Indoor Positioning and Indoor Navigation (IEEE)",
