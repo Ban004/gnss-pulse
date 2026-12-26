@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:36:40+00:00",
+ "updated": "2026-12-26T00:30:52+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -145,8 +145,8 @@
    "submission_type": null,
    "publication": null,
    "notes": null,
-   "page_hash": "c1e8352c4ba7",
-   "checked": "2026-12-24"
+   "page_hash": "136c6abeb979",
+   "checked": "2026-12-26"
   },
   {
    "name": "Intl. Conference on Localization and GNSS",
