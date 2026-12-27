@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:14:59+00:00",
+ "updated": "2026-12-27T00:03:11+00:00",
  "failed_sources": [
   "GPS Solutions",
   "Journal of Geodesy",
@@ -7,6 +7,54 @@
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Fig. 8. Block diagram of the unmanned control system of the RBTTS-400: GNSC — global navigation satellite communication.",
+   "url": "https://doi.org/10.17816/0321-4443-713461-4438565",
+   "summary": "",
+   "source": "Crossref",
+   "date": null,
+   "kind_hint": "component",
+   "doi": "10.17816/0321-4443-713461-4438565",
+   "venue": "Crossref",
+   "authors": "",
+   "issn": [],
+   "id": "506caac4881cb157",
+   "relevant": true,
+   "category": "product",
+   "ai_summary": "Block diagram of the RBTTS‑400 unmanned control system highlighting the Global Navigation Satellite Communication (GNSC) module.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-27T00:03:11+00:00",
+   "media": 1
+  },
+  {
+   "title": "ACCURACY OF POSITIONING OF SATELLITE NAVIGATION EQUIPMENT UNDER THE INFLUENCE OF DELIBERATE INTERFERENCE",
+   "url": "https://doi.org/10.21681/3034-4050-2026-6-24-32",
+   "summary": "",
+   "source": "Crossref",
+   "date": "2026-12-26",
+   "kind_hint": "paper",
+   "doi": "10.21681/3034-4050-2026-6-24-32",
+   "venue": "Telecommunications and Comunications",
+   "authors": "Maxim Nosov, Natalia Perova, Alexander Kurakin, Sergey Yakushenko",
+   "issn": [
+    "3034-4050"
+   ],
+   "id": "7eb066b29a8468db",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Study of positioning accuracy degradation in satellite navigation equipment under deliberate interference (jamming).",
+   "importance": 4,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-27T00:03:11+00:00",
+   "media": 1
+  },
   {
    "title": "INFOX IX Series (4- to 32-Element) CRPA Anti-Jamming & Anti-Spoofing GNSS Antennas: Official Engineering Datasheets & Field Verification Reference (infoXgnss)",
    "url": "https://doi.org/10.5281/zenodo.25620000",
