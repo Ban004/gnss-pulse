@@ -1,11 +1,58 @@
 {
- "updated": "2026-12-30T16:35:09+00:00",
+ "updated": "2026-12-31T01:17:33+00:00",
  "failed_sources": [
-  "GNSS internship",
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Threat Assessment of Progressive GPS Spoofing Attacks in Intelligent Electric-Vehicle Positioning Systems",
+   "url": "https://doi.org/10.1109/icaice72707.2026.11850920",
+   "summary": "",
+   "source": "Crossref",
+   "date": "2026-11",
+   "kind_hint": "conference",
+   "doi": "10.1109/icaice72707.2026.11850920",
+   "venue": "2026 7th International Conference on Artificial Intelligence and Computer Engineering (ICAICE)",
+   "authors": "Yangsheng Liu, Zhonglong Li, Xing Xie, Yi Luo",
+   "issn": [],
+   "id": "8abc6ddcd93744a3",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Analyzes progressive GPS spoofing attacks on intelligent electric‑vehicle positioning systems and evaluates their impact on navigation reliability.",
+   "importance": 4,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-31T01:17:33+00:00",
+   "media": 1
+  },
+  {
+   "title": "Digital Twin-Assisted Deep Reinforcement Learning for Anti-Jamming in UAV-Satellite Integrated 6G Networks Under Mobile UAV Jamming",
+   "url": "https://doi.org/10.66890/jstic.2026.11.02.102",
+   "summary": "UAV-satellite integrated 6G networks are vulnerable to mobile jamming because of time-varying satellite visibility, aerial mobility, co-channel interference, imperfect channel state information (CSI), and partially observable jammer behavior. This paper proposes DT-HARL, a digital-twin-assisted handover- and jammer-aware reinforcement learning framework for predictive anti-jamming control. DT-HARL couples a synchronized digital twin and jammer-state predictor with link survival probability, handover-risk index, and topology-jamming resilience modeling to construct a predictive graph belief. A feasibility-masked hybrid actor jointly controls satellite association, UAV relay selection, channel assignment, transmit power, and handover, while a trajectory-level conditional value-at-risk (CVaR) critic suppresses persistent high-loss events. Simulation results over ten independent seeds show that DT-HARL achieves 3.56±0.08 Mbps throughput, 17.27±0.26 dB SINR, and a packet delivery ratio of 0.872±0.006. Compared with DT-DRL without trajectory-risk learning, DT-HARL improves throughput by approximately 11.3%, while reducing outage probability from 0.100 to 0.062, recovery time from 2.82 to 1.91 s, and trajectory-level CVaR from 0.161 to 0.102. The ping-pong ratio is further reduced from 0.077 to 0.041, while the topology resilience index increases to 0.826±0.009. Robustness, multi-jammer, ablation, and sensitivity evaluations further indicate consistent advantages under imperfect CSI",
+   "source": "Crossref",
+   "date": "2026-12-20",
+   "kind_hint": "paper",
+   "doi": "10.66890/jstic.2026.11.02.102",
+   "venue": "Journal of Science and Technology on Information and Communications",
+   "authors": "Hoang Hiep Le, Huu-Huy Ngo",
+   "issn": [
+    "3126-3232"
+   ],
+   "id": "55b6d3d60f637a74",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Presents a digital‑twin‑assisted deep reinforcement learning scheme to mitigate jamming in UAV‑satellite integrated 6G networks.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2026-12-31T01:17:33+00:00",
+   "media": 1
+  },
   {
    "title": "ScalLoc: Continuous Oblique Thermal UAV Geo-Localization with a 2D Satellite Map",
    "url": "https://doi.org/10.3390/drones0004711647",
@@ -152,7 +199,7 @@
   },
   {
    "title": "China helps Pakistan improve satellite navigation accuracy to an incredible 40 centimetres - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbVRmakR4NHktdF9rSVJRYnYwSWxpeVFaQUYxLVQyNDRtcDdiaEFtclA4dmo1NllyN01mSTBxR0JFTm9NQVNsbTNKTjlsdk1hN0hKYjg2YTBfUDJ1Z0hvMGVqOE5oeC1qUEdzeWt1RkJ0Y3o1ZV9XQmN1VmhrcHZ2c3pIUG9WNm1LblN1dERsY1RGRE5vYjN4ak1vcjEtbUxXaHVqc0V1aThBaWZQdDIwcE1NY2xvWlF0MWtINVdZczlWRlVDaXZiRnZ4WGNqbjNFLVpvUjlwb0pXTFEzX0QzbHBJOVdHSFpfZEViam9pUUVKci1iUUFEbDd5M1VvYk5UZXpDVNIBigJBVV95cUxPS25Fc3R2Vm9XVE92UXAyb1hQOVRGQ014eW10T0FVRkpId3FmM01NN3VqcjdUODhzczdOZ0Q4LUJrV0M1REwzSUxyclhIRnBBN3lnajlRbnU4WFBud1VPRzlfX1dSZ05GVFlhdnl2SENjR01ZY2tuaE85ZTZZZEozSGprZUstUVJnZTAtWnNhbDNndjhNUWZlZ01xcjVHMXJxWmd1ZE5OdHFhZDhrQlc0WGhMbjI0dl9Md2xNRVFUQ0lhbkFaVmdMRHVKZjNyOXNvNTBiQm9HbzlMYUQ0NF9zY3A2NmpRSVB5ZlJvbFBnWXJJQW8xRVBGTzVFQUdldnRaVURveW5jb01hUQ?oc=5",
+   "url": "https://timesofindia.indiatimes.com/defence/international/china-helps-pakistan-improve-satellite-navigation-accuracy-to-an-incredible-40-centimetres/articleshow/137165322.cms",
    "summary": "China helps Pakistan improve satellite navigation accuracy to an incredible 40 centimetres &nbsp;&nbsp; The Times of India",
    "source": "Google News GNSS",
    "date": "2026-12-30",
@@ -168,7 +215,9 @@
    "location": "Beijing, China",
    "region": "Other",
    "tier": "unknown",
-   "added": "2026-12-30T16:35:09+00:00"
+   "added": "2026-12-30T16:35:09+00:00",
+   "media": 1,
+   "image": "https://static.toiimg.com/thumb/msid-137165767,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
   },
   {
    "title": "A Calibrated Simulation Framework for Evaluating Latency-and Dropout-Robust Infrastructure Multi-Sensor Localization in Container Terminals",
