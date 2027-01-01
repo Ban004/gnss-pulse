@@ -1,10 +1,31 @@
 {
- "updated": "2027-01-01T10:07:59+00:00",
+ "updated": "2027-01-01T16:58:04+00:00",
  "failed_sources": [
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+   "url": "https://arxiv.org/abs/2612.50035v1",
+   "summary": "Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to challenging operational conditions (e.g., darkness, dust, or high dynamics). Under these conditions, navigation relies solely on inertial sensors and leg odometry. In the latter, velocity measurements are corrupted by contact detection errors, foot deformation, and kinematic model inaccuracies, causing position error to accumulate with traveled distance. To enhance leg odometry performance, we propose QR-DOV, a DeepONet-aided framework that provides velocity updates to the navigation unscented Kalman filter without using external sensors. The branch network encodes a window of joint states, foot contacts, and inertial measurements, and the trunk network encodes the time within the window, so the network represents the body velocity as a continuous function of time. The network is trained with a window-end Sobolev loss, which matches both the velocity and its acceleration at the end of the window, and a velocity constraint sets the lateral and vertical velocities to zero when they are small. To further improve the performance, we employ velocity constraints. We evaluate our approach on two different datasets, with over 244 minutes and 5.6km of real-world recordings, using cross-validation in which the test data are never seen during training. Our approach reduces the position error by ",
+   "source": "arXiv",
+   "date": "2026-12-31",
+   "kind_hint": "preprint",
+   "doi": null,
+   "venue": "arXiv",
+   "id": "e8d51ab18bfef4cc",
+   "relevant": true,
+   "category": "preprint",
+   "ai_summary": "Presents QR-DOV, integrating DeepONet with an Unscented Kalman Filter to enhance leg odometry navigation for quadrupedal robots in GNSS-denied settings.",
+   "importance": 2,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "unknown",
+   "added": "2027-01-01T16:58:04+00:00",
+   "media": 1
+  },
   {
    "title": "STAR: Structure-aware representation learning for efficient and robust UAV-based geo-localization",
    "url": "https://doi.org/10.26599/commtr.2026.9640056",
