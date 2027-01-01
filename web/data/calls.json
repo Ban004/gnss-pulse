@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:17:35+00:00",
+ "updated": "2027-01-01T01:38:42+00:00",
  "conferences": [
   {
    "name": "ION GNSS+ (Intl. Technical Meeting of the ION Satellite Division)",
@@ -249,9 +249,9 @@
    "camera_ready": null,
    "submission_type": "full paper",
    "publication": "IEEE Xplore Digital Library",
-   "notes": "Accepted papers will be published in IEEE Xplore and indexed in Scopus and Web of Science.",
-   "page_hash": "e868d9414779",
-   "checked": "2026-12-09"
+   "notes": "Special session proposals due 2027-01-15; tutorial proposals due 2027-02-14",
+   "page_hash": "2acb551b2be1",
+   "checked": "2027-01-01"
   },
   {
    "name": "IEEE Intl. Conference on Acoustics",
@@ -312,9 +312,9 @@
    "camera_ready": null,
    "submission_type": "abstract",
    "publication": null,
-   "notes": "Held in Vienna (Austria) and online; abstract deadline 2027-01-12",
-   "page_hash": "ed5e4ac817df",
-   "checked": "2026-12-15"
+   "notes": "Website suspended due to cyber‑attack; expected to be fully operational by 2027-01-06; conference also available online.",
+   "page_hash": "dda50f28b29b",
+   "checked": "2027-01-01"
   },
   {
    "name": "AGU Annual Meeting",
