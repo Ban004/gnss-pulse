@@ -1,10 +1,60 @@
 {
- "updated": "2027-01-02T01:33:19+00:00",
+ "updated": "2027-01-02T09:37:28+00:00",
  "failed_sources": [
   "Inside GNSS",
   "ESA Navigation"
  ],
  "items": [
+  {
+   "title": "Dual-frequency analysis of Earth’s ionospheric effects on multi-GNSS signals received at the lunar surface",
+   "url": "https://doi.org/10.1016/j.asr.2026.12.108",
+   "summary": "",
+   "source": "Crossref",
+   "date": "2027-01",
+   "kind_hint": "paper",
+   "doi": "10.1016/j.asr.2026.12.108",
+   "venue": "Advances in Space Research",
+   "authors": "Cemali Altuntas",
+   "issn": [
+    "0273-1177"
+   ],
+   "id": "f985c6d9ebf8ee87",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Analyzes Earth's ionospheric effects on multi-GNSS signals received on the lunar surface using dual-frequency methods.",
+   "importance": 4,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "Q1",
+   "added": "2027-01-02T09:37:28+00:00",
+   "media": 1
+  },
+  {
+   "title": "Tightly coupled vision-UWB estimation with IMU-assisted bearing alignment for decentralized air-ground cooperative localization in GNSS-denied environments",
+   "url": "https://doi.org/10.1016/j.measurement.2026.124531",
+   "summary": "",
+   "source": "Crossref",
+   "date": "2027-01",
+   "kind_hint": "paper",
+   "doi": "10.1016/j.measurement.2026.124531",
+   "venue": "Measurement",
+   "authors": "Xiangrui Tian, Song Zeng, Kang Miao",
+   "issn": [
+    "0263-2241"
+   ],
+   "id": "1ea115c1c2c0b957",
+   "relevant": true,
+   "category": "paper",
+   "ai_summary": "Proposes tightly coupled vision-UWB estimation with IMU-assisted bearing alignment for decentralized cooperative localization in GNSS-denied settings.",
+   "importance": 3,
+   "deadline": null,
+   "location": null,
+   "region": "Other",
+   "tier": "Q1",
+   "added": "2027-01-02T09:37:28+00:00",
+   "media": 1
+  },
   {
    "title": "Autonomous Integrity Monitoring for GNSS/5G/IMU Fault-Tolerant Integrated Navigation",
    "url": "https://doi.org/10.1109/upinlbs73231.2026.11855119",
